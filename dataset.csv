@@ -1,0 +1,26 @@
+question,correct_answer,topic,difficulty
+"What is NLP?","Natural Language Processing enables computers to understand human language.","NLP","Easy"
+"What is NLP?","NLP helps machines process and analyze human language.","NLP","Easy"
+"What is NLP?","NLP allows computers to interpret text and speech.","NLP","Easy"
+
+"What is Machine Learning?","Machine learning enables systems to learn patterns from data.","Machine Learning","Easy"
+"What is Machine Learning?","Machine learning allows computers to improve from experience without explicit programming.","Machine Learning","Easy"
+"What is Machine Learning?","Machine learning uses algorithms to learn from data automatically.","Machine Learning","Easy"
+
+"What is Overfitting?","Overfitting occurs when a model memorizes training data and fails on unseen data.","Machine Learning","Medium"
+"What is Overfitting?","Overfitting happens when a model performs well on training data but poorly on new data.","Machine Learning","Medium"
+
+"What is OOP?","Object-oriented programming organizes software using classes and objects.","Programming","Easy"
+"What is OOP?","OOP is a programming paradigm based on objects and classes.","Programming","Easy"
+
+"What is SQL?","SQL is a language used to query and manage relational databases.","DBMS","Easy"
+"What is SQL?","SQL helps users store retrieve and manipulate database data.","DBMS","Easy"
+
+"What is TCP?","TCP is a reliable communication protocol in computer networks.","Computer Networks","Easy"
+"What is TCP?","TCP ensures reliable data transmission between devices.","Computer Networks","Easy"
+
+"What is Artificial Intelligence?","Artificial intelligence enables machines to simulate human intelligence.","AI","Easy"
+"What is Artificial Intelligence?","AI allows systems to mimic human decision-making and learning.","AI","Easy"
+
+"What is Deep Learning?","Deep learning uses layered neural networks to learn complex patterns.","Deep Learning","Medium"
+"What is Deep Learning?","Deep learning is a subset of machine learning using deep neural networks.","Deep Learning","Medium"

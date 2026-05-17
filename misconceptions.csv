@@ -1,0 +1,18 @@
+question,wrong_concept,correction
+"What is Machine Learning?","Machine learning is only about robots.","Machine learning is about systems learning patterns from data."
+"What is Machine Learning?","Machine learning does not require data.","Machine learning fundamentally depends on data."
+"What is Machine Learning?","Machine learning is used to clean computer hardware.","Machine learning is about learning patterns from data not hardware cleaning."
+"What is NLP?","NLP is only speech recognition.","NLP also includes text understanding and language processing."
+"What is NLP?","NLP is not related to AI.","NLP is a subfield of artificial intelligence."
+
+"What is Overfitting?","Overfitting improves generalization.","Overfitting actually reduces performance on unseen data."
+
+"What is Supervised Learning?","Supervised learning uses unlabeled data.","Supervised learning requires labeled training data."
+
+"What is SQL?","SQL is a programming language for websites.","SQL is primarily used for relational database management."
+
+"What is TCP?","TCP is faster but unreliable.","TCP is reliable but slower than UDP."
+
+"What is Artificial Intelligence?","AI means only robots.","AI includes learning reasoning prediction and automation."
+
+"What is Deep Learning?","Deep learning does not use neural networks.","Deep learning is based on deep neural network architectures."
